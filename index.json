@@ -53,10 +53,10 @@
   {
     "name": "Aniyomi: Arvin-KD",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.arvinkd",
-    "apk": "aniyomi-en.arvinkd-v16.5.apk",
+    "apk": "aniyomi-en.arvinkd-v16.6.apk",
     "lang": "en",
-    "code": 5,
-    "version": "16.5",
+    "code": 6,
+    "version": "16.6",
     "nsfw": 0,
     "sources": [
       {
