@@ -104,10 +104,10 @@
   {
     "name": "Aniyomi: Rentaro",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.rentaro",
-    "apk": "aniyomi-en.rentaro-v16.31.apk",
+    "apk": "aniyomi-en.rentaro-v16.32.apk",
     "lang": "en",
-    "code": 31,
-    "version": "16.31",
+    "code": 32,
+    "version": "16.32",
     "nsfw": 1,
     "sources": [
       {
